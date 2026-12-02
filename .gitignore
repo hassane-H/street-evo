@@ -1,1 +1,12 @@
+# Environnement virtuel Python
+.venv/
 
+# Identifiants et configuration locale (mot de passe PostgreSQL)
+.env
+
+# Cache et fichiers compilés générés par Python
+__pycache__/
+*.py[cod]
+
+# Préférences locales de VS Code
+.vscode/
